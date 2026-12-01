@@ -4,7 +4,7 @@ import {
     AlertCircle,
     ArrowRight,
     Car,
-    CheckCircle2,
+    CheckCircle,
     Clock,
     Truck,
     Users,
@@ -229,7 +229,7 @@ const pendingDpBooking = computed(() => {
                 <div class="rounded-[6px] border border-border bg-card p-4">
                     <div class="flex items-center justify-between text-muted-foreground mb-1">
                         <span class="text-xs font-semibold uppercase tracking-wider">Tugas Selesai</span>
-                        <CheckCircle2 class="size-4 text-emerald-600" />
+                        <span class="size-4 inline-block"></span>
                     </div>
                     <div class="text-2xl font-bold tracking-tight text-foreground">{{ props.stats?.completed_tasks ?? 0 }}</div>
                     <div class="mt-1 text-xs text-muted-foreground">Unit telah kembali ke garasi</div>
@@ -330,7 +330,7 @@ const pendingDpBooking = computed(() => {
                 <div class="rounded-[6px] border border-border bg-card p-4">
                     <div class="flex items-center justify-between text-muted-foreground mb-1">
                         <span class="text-xs font-semibold uppercase tracking-wider">Sewa Selesai</span>
-                        <CheckCircle2 class="size-4 text-emerald-600" />
+                        <CheckCircle class="size-4 text-emerald-600" />
                     </div>
                     <div class="text-2xl font-bold tracking-tight text-foreground">{{ props.stats?.completed_count ?? 0 }}</div>
                     <div class="mt-1 text-xs text-muted-foreground">Riwayat rental yang berhasil diselesaikan</div>

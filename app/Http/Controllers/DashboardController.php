@@ -28,7 +28,7 @@ class DashboardController extends Controller
         return $this->pelangganDashboard($user);
     }
 
-    private function adminDashboard(): Response
+private function adminDashboard(): Response
     {
         $totalVehicles = Vehicle::count();
         $rentedVehicles = Booking::whereIn('status', ['on_rent', 'delivering'])->count();
